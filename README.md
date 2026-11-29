@@ -21,11 +21,23 @@
 
 ---
 
+<table align="left" style="margin-right: 20px;">
+  <tr><th>📌 Quick Info</th></tr>
+  <tr><td><b>Education:</b> B.Sc. Data Science & AI @ Christ University</td></tr>
+  <tr><td><b>Location:</b> Delhi NCR, India</td></tr>
+  <tr><td><b>Focus:</b> Full-Stack & Applied AI</td></tr>
+  <tr><th>🌐 Languages</th></tr>
+  <tr><td>🇬🇧 English ★★★★★</td></tr>
+  <tr><td>🇮🇳 Hindi ★★★★★</td></tr>
+</table>
+
 ## 🚀 About Me
 
 I am a full-stack developer and **B.Sc. (Hons.) Data Science and Artificial Intelligence** undergraduate at **Christ (Deemed to be University), Delhi NCR** (Expected May 2027). 
 
 I have hands-on experience building production web applications using **React, Node.js, Express, MySQL, TypeScript, and modern JavaScript tooling**, backed by a strong foundation in computer science, data structures & algorithms, and machine learning. Comfortable across the stack—from responsive frontend architecture to REST API design and relational databases.
+
+<br clear="left"/>
 
 ---
 
