@@ -21,23 +21,11 @@
 
 ---
 
-<table align="left" style="margin-right: 20px;">
-  <tr><th>📌 Quick Info</th></tr>
-  <tr><td><b>Education:</b> B.Sc. Data Science & AI @ Christ University</td></tr>
-  <tr><td><b>Location:</b> Delhi NCR, India</td></tr>
-  <tr><td><b>Focus:</b> Full-Stack & Applied AI</td></tr>
-  <tr><th>🌐 Languages</th></tr>
-  <tr><td>🇬🇧 English ★★★★★</td></tr>
-  <tr><td>🇮🇳 Hindi ★★★★★</td></tr>
-</table>
-
 ## 🚀 About Me
 
 I am a full-stack developer and **B.Sc. (Hons.) Data Science and Artificial Intelligence** undergraduate at **Christ (Deemed to be University), Delhi NCR** (Expected May 2027). 
 
 I have hands-on experience building production web applications using **React, Node.js, Express, MySQL, TypeScript, and modern JavaScript tooling**, backed by a strong foundation in computer science, data structures & algorithms, and machine learning. Comfortable across the stack—from responsive frontend architecture to REST API design and relational databases.
-
-<br clear="left"/>
 
 ---
 
@@ -112,7 +100,7 @@ I have hands-on experience building production web applications using **React, N
 <div align="center">
 
 <a href="https://linkedin.com/in/sumit-nagesia"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:sumitnagesia826@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="mailto:sumitnagesia826@gmail.com"><img src="https://img.shields.io/badge/D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://github.com/SumitNagesia123"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
 </div>
