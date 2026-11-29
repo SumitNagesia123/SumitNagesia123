@@ -66,6 +66,8 @@ I have hands-on experience building production web applications using **React, N
 | :--- | :--- | :--- |
 | **MindTheMusic** | React, Vite, Tailwind CSS | Responsive music discovery and analytics dashboard to visualize listening trends and track-level insights with external API integrations. |
 | **ExpenseFlow** | React, Node.js, Express, MySQL | Full-stack expense and budget tracker with RESTful APIs, normalized MySQL schema, budget analytics, and interactive dashboard charts. |
+| **AI Study Assistant** | React, Vite, Tailwind CSS, AI | Intelligent study platform featuring smart flashcards, document management, notes organization, and interactive AI study tools. |
+| **Secure Todo App** | Next.js, React, Tailwind CSS | Enterprise-grade secure task management dashboard with robust authentication, role-based workflows, and modern UI. |
 
 ---
 
