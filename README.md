@@ -100,7 +100,7 @@ I have hands-on experience building production web applications using **React, N
 <div align="center">
 
 <a href="https://linkedin.com/in/sumit-nagesia"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:sumitnagesia826@gmail.com"><img src="https://img.shields.io/badge/D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="mailto:sumitnagesia826@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://github.com/SumitNagesia123"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
 </div>
