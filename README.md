@@ -1,27 +1,33 @@
 <div align="center">
 
-# 👋 Hi, I'm Sumit Nagesia
+# Sumit Nagesia
 
-### Full-Stack Developer & Data Science / AI Undergraduate
+**Full-Stack Developer & Data Science / AI Undergraduate | Building scalable web apps & ML systems 🚀**
 
-<p align="center">
-  <a href="https://linkedin.com/in/sumit-nagesia"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/SumitNagesia123"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="mailto:sumitnagesia826@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+![Status](https://img.shields.io/badge/status-active-brightgreen)
+![License](https://img.shields.io/badge/license-MIT-blue)
+![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SumitNagesia123&label=Profile%20views&color=0A66C2&style=flat" alt="Profile Views">
-  <img src="https://img.shields.io/github/followers/SumitNagesia123?label=Followers&style=flat&color=0A66C2" alt="Followers">
-  <img src="https://img.shields.io/github/last-commit/SumitNagesia123/SumitNagesia123?label=Profile%20update&style=flat&color=8A2BE2" alt="Last Commit">
-  <img src="https://img.shields.io/badge/Location-Delhi%20NCR-E4405F?style=flat&logo=googlemaps&logoColor=white" alt="Location">
-</p>
+[GitHub Profile](https://github.com/SumitNagesia123) · [LinkedIn](https://linkedin.com/in/sumit-nagesia) · [Email](mailto:sumitnagesia826@gmail.com)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## Table of Contents
+
+- [About Me](#about-me)
+- [Key Highlights](#key-highlights)
+- [Professional Experience](#professional-experience)
+- [Tech Stack](#tech-stack)
+- [Featured Projects](#featured-projects)
+- [Certifications & Education](#certifications--education)
+- [GitHub Stats](#github-stats)
+- [Connect With Me](#connect-with-me)
+
+---
+
+## About Me
 
 I am a full-stack developer and **B.Sc. (Hons.) Data Science and Artificial Intelligence** undergraduate at **Christ (Deemed to be University), Delhi NCR** (Expected May 2027). 
 
@@ -29,7 +35,17 @@ I have hands-on experience building production web applications using **React, N
 
 ---
 
-## 💼 Professional Experience
+## Key Highlights
+
+- 🎯 **Full-Stack Development**: React, Vite, Tailwind CSS, Node.js, Express
+- 🤖 **AI & Machine Learning**: Python, ML fundamentals, Data Science coursework
+- 💼 **Professional Experience**: Frontend Intern at Jobiffi, Web Intern at PrismStudio
+- 🎓 **Education**: B.Sc. Data Science & AI at Christ University
+- 🏆 **Certifications**: Intel Unnati AI, NPTEL, LetsUpgrade Python Bootcamp
+
+---
+
+## Professional Experience
 
 ### 🏢 Jobiffi — Full Stack Developer Intern *(Jan 2026 – Apr 2026)*
 - Built a scalable job-portal frontend using **React, Vite, Tailwind CSS, and TypeScript**, organizing the codebase into reusable, modular components.
@@ -44,13 +60,9 @@ I have hands-on experience building production web applications using **React, N
 
 ---
 
-## 💻 Tech Stack & Tools
+## Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,ts,cpp,react,vite,tailwind,nodejs,express,fastapi,mysql,html,css,git,github,vscode&perline=8" alt="Tech Stack Icons" />
-</p>
-
-| Category | Technologies & Tools |
+| Layer | Technologies |
 | :--- | :--- |
 | **Languages & Core** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white) |
 | **Frontend Development** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white) Zustand, React Hook Form, HTML5, CSS3 |
@@ -60,7 +72,7 @@ I have hands-on experience building production web applications using **React, N
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | Tech Stack | Description |
 | :--- | :--- | :--- |
@@ -71,7 +83,7 @@ I have hands-on experience building production web applications using **React, N
 
 ---
 
-## 📜 Certifications & Education
+## Certifications & Education
 
 ### Certifications
 - **Data Visualisation: Empowering Business with Effective Insights** — Tata Group (Forage), Jul 2026
@@ -86,7 +98,7 @@ I have hands-on experience building production web applications using **React, N
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=SumitNagesia123&show_icons=true&hide_border=true&theme=transparent" alt="GitHub Stats" />
@@ -95,7 +107,7 @@ I have hands-on experience building production web applications using **React, N
 
 ---
 
-## 📫 Connect with Me
+## Connect With Me
 
 <div align="center">
 
